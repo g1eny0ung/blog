@@ -12,7 +12,6 @@ categories:
 tags:
   - Chrome Extension
   - ClojureScript
-  - Figwheel Main
 ---
 
 Bring a smooth experience to the development of Chrome Extension.

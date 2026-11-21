@@ -90,12 +90,12 @@ collapseNavItems = ["posts", "categories", "tags", "rss"]
 # noDefaultSummaryCover = true
 # hideAuthorInSummary = true
 showTableOfContents = true
+showPostTaxonomies = true
 showSummaryCoverInPost = true
 imageZoomableInPost = true
 showPrevNextPost = true
-reorderShares = ["x"]
+# reorderShares = ["x", "facebook", "whatsapp"]
 
-# https://gohugo.io/templates/embedded/#configure-x-twitter-cards
 [params.social]
 twitter = "g1eny0ung"
 
